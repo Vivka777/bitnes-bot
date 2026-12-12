@@ -11,7 +11,7 @@ TOKEN = os.getenv("DISCORD_TOKEN")
 
 
 ALLOWED_ROLE_IDS = [
-    1581243837916127344,  
+    1581335294379032636,  
     1391473381840257136,  
     1521611077484281907,  
     1520882445619036221,  
@@ -23,23 +23,23 @@ ALLOWED_USER_IDS = []
 
 APP_CHANNELS = [
     1581241774003716146,  
-    1581242401278922812, 
+    1581312057062596810, 
 ]
 
 
 APPEAL_AND_COMPLAINT_CHANNELS = [
     1581241864873447444,  
-    1581242467200794734, 
+    1581312478191685845, 
 ]
 
 
 CALL_ADMIN_CHANNELS = [
     1581242063620538520,  
-    1581242611639783435,  
+    1581312613567168624,  
 ]
 
 
-TEST_ALL_LOGS_CHANNEL = 1581242658154750003
+LOGS_CHANNEL = 1581312832006393986
 
 
 MAIN_USER_LOGS = 1484785904253145149        # Входы/выходы участников, смена ников/аватарок
@@ -665,7 +665,7 @@ class CallAcceptView(discord.ui.View):
 
 async def send_discord_log(guild: discord.Guild, main_channel_id: int, embed: discord.Embed):
    
-    targets = [TEST_ALL_LOGS_CHANNEL]
+    targets = [LOGS_CHANNEL]
     
     
     main_ch = bot.get_channel(main_channel_id)
